@@ -1,5 +1,3 @@
-#Planeación de los ejercicios
-
 ##Escribir
 1. Preguntas de escribir el número en letra.
 2. preguntas de escribir en número el numero escrito en letra.
