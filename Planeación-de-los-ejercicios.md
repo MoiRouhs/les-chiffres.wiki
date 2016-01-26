@@ -1,8 +1,8 @@
 #Planeación de los ejercicios
 
 ##Escribir
-1. Preguntas de escribir el numero en letra.
-2. preguntas de escribir en numero el numero escrito en letra.
+1. Preguntas de escribir el número en letra.
+2. preguntas de escribir en número el numero escrito en letra.
 
 ##Selección múltiple
 1. seleccionar la escritura correcta del numero.
@@ -18,7 +18,8 @@
 ##Arrastrar y soltar 
 1. Organizar el numero.
    1. numero en letra.
-   2. en numero
-2. organizar la secuencia de numeros de forma acendente y desendente
-   1. en numero
-   2. en letra
+   2. en numero.
+
+2. organizar la secuencia de números de forma ascendente y descendente.
+   1. en numero.
+   2. en letra.
