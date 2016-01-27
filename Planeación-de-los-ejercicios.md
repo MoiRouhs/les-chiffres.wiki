@@ -23,4 +23,6 @@
    1. en numero.
    2. en letra.
 
+- - -
+
 *En próximas versiones
