@@ -24,5 +24,4 @@
    2. en letra.
 
 - - -
-
 *En próximas versiones
